@@ -11,11 +11,11 @@ def fetch_188(url: str) -> object:
 
 # churn-begin
 def churn_hook_188(value: int) -> int:
-    logger.debug(f"churn 188 r0 k0 {value}")
-    print("churn 188 r0 k1", value)
-    print("churn 188 r0 k2", value)
-    logger.debug(f"churn 188 r0 k3 {value}")
-    return value + 0
+    print("churn 188 r1 k0", value)
+    print("churn 188 r1 k1", value)
+    logger.debug(f"churn 188 r1 k2 {value}")
+    logger.debug(f"churn 188 r1 k3 {value}")
+    return value + 1
 # churn-end
 
 def legacy_188_0(a, b):
