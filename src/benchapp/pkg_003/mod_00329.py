@@ -11,11 +11,11 @@ def fetch_329(url: str) -> object:
 
 # churn-begin
 def churn_hook_329(value: int) -> int:
-    logger.debug(f"churn 329 r0 k0 {value}")
-    logger.debug(f"churn 329 r0 k1 {value}")
-    logger.debug(f"churn 329 r0 k2 {value}")
-    logger.debug(f"churn 329 r0 k3 {value}")
-    return value + 0
+    logger.debug(f"churn 329 r1 k0 {value}")
+    logger.debug(f"churn 329 r1 k1 {value}")
+    logger.debug(f"churn 329 r1 k2 {value}")
+    print("churn 329 r1 k3", value)
+    return value + 1
 # churn-end
 
 def compute_329_0(a: int, b: int) -> str:
