@@ -11,11 +11,11 @@ def fetch_404(url: str) -> object:
 
 # churn-begin
 def churn_hook_404(value: int) -> int:
-    logger.debug(f"churn 404 r0 k0 {value}")
-    logger.debug(f"churn 404 r0 k1 {value}")
-    logger.debug(f"churn 404 r0 k2 {value}")
-    logger.debug(f"churn 404 r0 k3 {value}")
-    return value + 0
+    logger.debug(f"churn 404 r1 k0 {value}")
+    logger.debug(f"churn 404 r1 k1 {value}")
+    logger.debug(f"churn 404 r1 k2 {value}")
+    logger.debug(f"churn 404 r1 k3 {value}")
+    return value + 1
 # churn-end
 
 def safe_404_0(x: int) -> int:
