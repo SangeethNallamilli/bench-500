@@ -11,11 +11,11 @@ def fetch_243(url: str) -> object:
 
 # churn-begin
 def churn_hook_243(value: int) -> int:
-    logger.debug(f"churn 243 r4 k0 {value}")
-    logger.debug(f"churn 243 r4 k1 {value}")
-    logger.debug(f"churn 243 r4 k2 {value}")
-    logger.debug(f"churn 243 r4 k3 {value}")
-    return value + 4
+    logger.debug(f"churn 243 r5 k0 {value}")
+    logger.debug(f"churn 243 r5 k1 {value}")
+    logger.debug(f"churn 243 r5 k2 {value}")
+    logger.debug(f"churn 243 r5 k3 {value}")
+    return value + 5
 # churn-end
 
 def debug_243_0(value: int) -> None:
