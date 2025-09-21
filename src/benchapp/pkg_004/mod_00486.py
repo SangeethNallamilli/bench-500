@@ -11,11 +11,11 @@ def fetch_486(url: str) -> object:
 
 # churn-begin
 def churn_hook_486(value: int) -> int:
-    logger.debug(f"churn 486 r3 k0 {value}")
-    logger.debug(f"churn 486 r3 k1 {value}")
-    logger.debug(f"churn 486 r3 k2 {value}")
-    logger.debug(f"churn 486 r3 k3 {value}")
-    return value + 3
+    logger.debug(f"churn 486 r4 k0 {value}")
+    logger.debug(f"churn 486 r4 k1 {value}")
+    logger.debug(f"churn 486 r4 k2 {value}")
+    logger.debug(f"churn 486 r4 k3 {value}")
+    return value + 4
 # churn-end
 
 def legacy_486_0(a, b):
