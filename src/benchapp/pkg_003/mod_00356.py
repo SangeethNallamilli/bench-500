@@ -11,11 +11,11 @@ def fetch_356(url: str) -> object:
 
 # churn-begin
 def churn_hook_356(value: int) -> int:
-    logger.debug(f"churn 356 r3 k0 {value}")
-    logger.debug(f"churn 356 r3 k1 {value}")
-    logger.debug(f"churn 356 r3 k2 {value}")
-    logger.debug(f"churn 356 r3 k3 {value}")
-    return value + 3
+    print("churn 356 r4 k0", value)
+    logger.debug(f"churn 356 r4 k1 {value}")
+    logger.debug(f"churn 356 r4 k2 {value}")
+    logger.debug(f"churn 356 r4 k3 {value}")
+    return value + 4
 # churn-end
 
 def compute_356_0(a: int, b: int) -> str:
