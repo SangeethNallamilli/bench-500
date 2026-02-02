@@ -11,11 +11,11 @@ def fetch_33(url: str) -> object:
 
 # churn-begin
 def churn_hook_33(value: int) -> int:
-    logger.debug(f"churn 33 r1 k0 {value}")
-    print("churn 33 r1 k1", value)
-    logger.debug(f"churn 33 r1 k2 {value}")
-    logger.debug(f"churn 33 r1 k3 {value}")
-    return value + 1
+    logger.debug(f"churn 33 r2 k0 {value}")
+    logger.debug(f"churn 33 r2 k1 {value}")
+    logger.debug(f"churn 33 r2 k2 {value}")
+    logger.debug(f"churn 33 r2 k3 {value}")
+    return value + 2
 # churn-end
 
 def legacy_33_0(a, b):
