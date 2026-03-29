@@ -11,11 +11,11 @@ def fetch_235(url: str) -> object:
 
 # churn-begin
 def churn_hook_235(value: int) -> int:
-    logger.debug(f"churn 235 r4 k0 {value}")
-    logger.debug(f"churn 235 r4 k1 {value}")
-    logger.debug(f"churn 235 r4 k2 {value}")
-    logger.debug(f"churn 235 r4 k3 {value}")
-    return value + 4
+    logger.debug(f"churn 235 r5 k0 {value}")
+    logger.debug(f"churn 235 r5 k1 {value}")
+    logger.debug(f"churn 235 r5 k2 {value}")
+    logger.debug(f"churn 235 r5 k3 {value}")
+    return value + 5
 # churn-end
 
 def parse_235_0(text: str) -> int:
