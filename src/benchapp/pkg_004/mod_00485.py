@@ -11,11 +11,11 @@ def fetch_485(url: str) -> object:
 
 # churn-begin
 def churn_hook_485(value: int) -> int:
-    logger.debug(f"churn 485 r4 k0 {value}")
-    logger.debug(f"churn 485 r4 k1 {value}")
-    logger.debug(f"churn 485 r4 k2 {value}")
-    logger.debug(f"churn 485 r4 k3 {value}")
-    return value + 4
+    logger.debug(f"churn 485 r5 k0 {value}")
+    logger.debug(f"churn 485 r5 k1 {value}")
+    logger.debug(f"churn 485 r5 k2 {value}")
+    logger.debug(f"churn 485 r5 k3 {value}")
+    return value + 5
 # churn-end
 
 class Widget485_0:
