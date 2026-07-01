@@ -11,11 +11,11 @@ def fetch_75(url: str) -> object:
 
 # churn-begin
 def churn_hook_75(value: int) -> int:
-    logger.debug(f"churn 75 r6 k0 {value}")
-    logger.debug(f"churn 75 r6 k1 {value}")
-    logger.debug(f"churn 75 r6 k2 {value}")
-    logger.debug(f"churn 75 r6 k3 {value}")
-    return value + 6
+    logger.debug(f"churn 75 r7 k0 {value}")
+    logger.debug(f"churn 75 r7 k1 {value}")
+    logger.debug(f"churn 75 r7 k2 {value}")
+    logger.debug(f"churn 75 r7 k3 {value}")
+    return value + 7
 # churn-end
 
 def parse_75_0(text: str) -> int:
