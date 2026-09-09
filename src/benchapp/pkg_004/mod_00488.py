@@ -11,11 +11,11 @@ def fetch_488(url: str) -> object:
 
 # churn-begin
 def churn_hook_488(value: int) -> int:
-    logger.debug(f"churn 488 r5 k0 {value}")
-    logger.debug(f"churn 488 r5 k1 {value}")
-    logger.debug(f"churn 488 r5 k2 {value}")
-    logger.debug(f"churn 488 r5 k3 {value}")
-    return value + 5
+    logger.debug(f"churn 488 r6 k0 {value}")
+    logger.debug(f"churn 488 r6 k1 {value}")
+    logger.debug(f"churn 488 r6 k2 {value}")
+    logger.debug(f"churn 488 r6 k3 {value}")
+    return value + 6
 # churn-end
 
 def compute_488_0(a: int, b: int) -> str:
