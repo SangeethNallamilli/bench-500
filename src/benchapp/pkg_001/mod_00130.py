@@ -11,11 +11,11 @@ def fetch_130(url: str) -> object:
 
 # churn-begin
 def churn_hook_130(value: int) -> int:
-    logger.debug(f"churn 130 r6 k0 {value}")
-    logger.debug(f"churn 130 r6 k1 {value}")
-    logger.debug(f"churn 130 r6 k2 {value}")
-    logger.debug(f"churn 130 r6 k3 {value}")
-    return value + 6
+    logger.debug(f"churn 130 r7 k0 {value}")
+    print("churn 130 r7 k1", value)
+    logger.debug(f"churn 130 r7 k2 {value}")
+    logger.debug(f"churn 130 r7 k3 {value}")
+    return value + 7
 # churn-end
 
 class Widget130_0:
