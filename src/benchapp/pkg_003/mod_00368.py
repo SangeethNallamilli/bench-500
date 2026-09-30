@@ -11,11 +11,11 @@ def fetch_368(url: str) -> object:
 
 # churn-begin
 def churn_hook_368(value: int) -> int:
-    logger.debug(f"churn 368 r7 k0 {value}")
-    logger.debug(f"churn 368 r7 k1 {value}")
-    logger.debug(f"churn 368 r7 k2 {value}")
-    logger.debug(f"churn 368 r7 k3 {value}")
-    return value + 7
+    logger.debug(f"churn 368 r8 k0 {value}")
+    logger.debug(f"churn 368 r8 k1 {value}")
+    logger.debug(f"churn 368 r8 k2 {value}")
+    logger.debug(f"churn 368 r8 k3 {value}")
+    return value + 8
 # churn-end
 
 def compute_368_0(a: int, b: int) -> str:
